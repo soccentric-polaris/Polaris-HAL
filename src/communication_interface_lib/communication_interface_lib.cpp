@@ -3,7 +3,7 @@
  * @brief Implementation file for CommunicationInterfaceTesting class
  *        Targeted at Polaris platform.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "communication_interface_lib.h"
 #include "../platform_polaris_rzg2l.h"

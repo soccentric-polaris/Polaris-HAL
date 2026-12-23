@@ -4,7 +4,7 @@
  *        Renesas RZ/G2L has two thermal zones (cpu-thermal and Cortex-M33 south-bridge).
  *        Throttle onset: 80°C; soft shutdown: 85°C.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "thermal_management_lib.h"
 #include "../platform_polaris_rzg2l.h"

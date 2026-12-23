@@ -3,7 +3,7 @@
  * @brief Implementation file for ClockAndTimingTesting class
  *        Targets Polaris platform.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "clock_and_timing_lib.h"
 #include "../platform_polaris_rzg2l.h"

@@ -3,7 +3,7 @@
  * @brief Implementation file for CameraInterfacesTesting class
  *        Target platform: Polaris Platform (Renesas RZ/G2L + Cortex-M33)
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "camera_interfaces_lib.h"
 #include "../platform_polaris_rzg2l.h"

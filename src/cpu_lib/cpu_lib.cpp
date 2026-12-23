@@ -3,7 +3,7 @@
  * @brief Implementation file for CpuTesting class — Polaris Platform (Renesas RZ/G2L)
  * @details Tests the quad-core Cortex-A55 CPU running at up to 2.4 GHz.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "cpu_lib.h"
 #include "../platform_polaris_rzg2l.h"
