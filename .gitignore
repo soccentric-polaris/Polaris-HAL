@@ -36,3 +36,9 @@ cppcheck_results.xml
 build_*/
 build_*/**/*
 build
+# Keep the standard docs tracked
+!docs/
+docs/*
+!docs/getting-started.md
+!docs/overview.md
+!docs/diagrams/
